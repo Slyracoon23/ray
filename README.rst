@@ -138,3 +138,15 @@ Getting Involved
 .. _`Meetup Group`: https://www.meetup.com/Bay-Area-Ray-Meetup/
 .. _`Twitter`: https://x.com/raydistributed
 .. _`Slack`: https://www.ray.io/join-slack?utm_source=github&utm_medium=ray_readme&utm_campaign=getting_involved
+
+Code Structure
+--------------
+
+Ray follows a layered architecture:
+
+- **C++ Core Runtime** (``/src``): High-performance distributed runtime including Raylet, GCS, and object manager
+- **Python API & AI Libraries** (``/python``): User-facing APIs and AI libraries (Data, Train, Tune, Serve)
+- **RLlib** (``/rllib``): Comprehensive reinforcement learning framework
+- **Multi-language Support**: C++ (``/cpp``) and Java (``/java``) APIs
+
+For detailed codebase structure documentation, see the project documentation.
